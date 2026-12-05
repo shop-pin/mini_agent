@@ -1,0 +1,3 @@
+
+# 测试依赖不入库（路径相对本文件所在目录 my_src/）
+stock/tests/node_modules/

@@ -1,0 +1,15 @@
+/*
+!/my_src
+!/my_docs
+!/.gitignore
+
+# my_src 里的构建产物与依赖
+my_src/node_modules/
+my_src/dist/
+my_src/.env
+# 本机 MCP 服务器挂载配置（含本机绝对路径——不入库）
+my_src/.mcp.json
+# Python 编译缓存
+__pycache__/
+# 股票域独立入库（框架零反向依赖 stock，缝契约不受影响）
+my_src/stock/__pycache__/
